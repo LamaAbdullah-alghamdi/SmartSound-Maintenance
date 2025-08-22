@@ -1,0 +1,11 @@
+data/processed/
+├── features/             # الميزات المستخرجة
+│   ├── mfcc_features.npy
+│   ├── spectrograms/
+│   └── spectral_contrast.npy
+├── labels/               # التصنيفات
+│   ├── training_labels.csv
+│   └── validation_labels.csv
+└── metadata/            # المعلومات الوصفية
+    ├── audio_metadata.csv
+    └── equipment_info.json

@@ -1,0 +1,27 @@
+audio_processing:
+  sample_rate: 44100
+  n_fft: 2048
+  hop_length: 512
+  n_mels: 128
+  n_mfcc: 40
+
+model:
+  audio_model_path: "models/audio_model.pth"
+  hidden_size: 256
+  num_classes: 10
+  learning_rate: 0.001
+  batch_size: 32
+
+seasonal:
+  yearly_seasonality: true
+  weekly_seasonality: true
+  daily_seasonality: false
+
+patterns:
+  similarity_threshold: 0.7
+  min_pattern_confidence: 0.6
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  debug: true

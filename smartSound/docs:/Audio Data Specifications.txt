@@ -1,0 +1,37 @@
+
+## 🎵 Audio Data Specifications
+
+### File Format
+- **Format**: WAV (PCM)
+- **Sample Rate**: 44.1 kHz
+- **Bit Depth**: 16-bit
+- **Channels**: Mono
+
+### Sample Categories
+
+#### Normal Operation
+- `pump_normal_*.wav` - Normal pump operation
+- `motor_normal_*.wav` - Normal motor sounds
+- `ac_normal_*.wav` - Normal AC unit operation
+
+#### Faulty Operation
+- `pump_bearing_fault_*.wav` - Bearing faults
+- `motor_imbalance_*.wav` - Motor imbalance
+- `ac_refrigerant_leak_*.wav` - Refrigerant leaks
+- `pump_cavitation_*.wav` - Cavitation sounds
+
+### Metadata Format
+Each audio file has corresponding metadata in JSON format:
+
+```json
+{
+  "filename": "pump_bearing_fault_001.wav",
+  "equipment_type": "pump",
+  "fault_type": "bearing_fault",
+  "fault_severity": "medium",
+  "recording_date": "2024-01-15",
+  "location": "facility_alpha",
+  "sample_rate": 44100,
+  "duration": 5.0,
+  "background_noise_level": "low"
+}

@@ -1,0 +1,2 @@
+data/external/
+└── weather_data.csv         # بيانات الطقس

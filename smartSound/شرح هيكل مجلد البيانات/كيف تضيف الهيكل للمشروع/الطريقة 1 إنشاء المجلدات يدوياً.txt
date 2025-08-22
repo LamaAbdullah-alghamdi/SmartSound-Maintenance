@@ -1,0 +1,15 @@
+# إنشاء الهيكل الكامل
+mkdir -p data/raw/{normal_operation,faulty_operation,background_noise}
+mkdir -p data/processed/{features,labels,metadata}
+mkdir -p data/models
+mkdir -p data/external
+
+# إنشاء ملفات وهمية للبداية
+touch data/raw/normal_operation/.gitkeep
+touch data/raw/faulty_operation/.gitkeep
+touch data/raw/background_noise/.gitkeep
+touch data/processed/features/.gitkeep
+touch data/processed/labels/.gitkeep
+touch data/processed/metadata/.gitkeep
+touch data/models/.gitkeep
+touch data/external/.gitkeep
